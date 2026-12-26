@@ -1,0 +1,6 @@
+name=PZ Memory Optimizer - Viewpoint Edition
+id=PZMemoryOptimizer
+author=enetrar
+description=Diagnostic core for Lua memory and game tick monitoring. Build 42.
+modversion=0.1.0
+versionMin=42.0.0
